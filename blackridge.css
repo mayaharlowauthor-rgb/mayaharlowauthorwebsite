@@ -44,8 +44,23 @@
 #books .book-content h3 a:hover { text-decoration: underline; text-underline-offset: .15em; }
 #books .book-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem 1.2rem; }
 #books .br-link { color: var(--parchment); }
-#about .portrait-wrap { width: min(11rem,60%); margin: 0 auto 1rem; }
-#about .about-box { align-self: center; }
+#about .about-box {
+  align-self: center;
+  gap: 2rem;
+}
+#about .portrait-wrap {
+  width: 4rem;
+  flex: none;
+  margin: 0;
+}
+#about .quote-text { margin: 0; }
+@media (max-width: 36rem) {
+  #about .about-box {
+    flex-direction: column;
+    gap: 1.25rem;
+    text-align: center;
+  }
+}
 .br-page { margin: 0; background: radial-gradient(ellipse at 78% 4%,#2a1e2e 0%,#120e17 53%); min-height: 100vh; color: var(--paper); font: 1rem/1.6 var(--book-sans); }
 .br-page * { box-sizing: border-box; }
 .br-page a { color: inherit; }
