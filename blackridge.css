@@ -15,7 +15,7 @@
   display: grid; grid-template-columns: minmax(0, 1fr) minmax(11rem, 29%);
   align-items: center; gap: clamp(1rem,4vw,4rem);
   background: linear-gradient(90deg,#050c0cf2 2%,#07100ee5 28%,#07100e78 51%,#07111412 76%),
-    url('https://github.com/user-attachments/assets/629e2c26-28ed-4797-a96a-e35792f662fe') center 53% / cover;
+    url('blackridge-council.svg') center 53% / cover;
   border: 1px solid #cfbc8a47; border-radius: .85rem; color: var(--paper);
   overflow: hidden; isolation: isolate;
 }
